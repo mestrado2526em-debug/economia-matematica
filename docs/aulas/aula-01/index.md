@@ -2,7 +2,7 @@
 title: "Aula 1: Pre_Requisistos"
 ---
 
-# Aula 4: Pre_requisitos
+# Aula 1: Pre_requisitos
 
 *30 de novembro de 2026*
 
@@ -29,7 +29,7 @@ No fim da aula, deves ser capaz de:
 
 ## O que é preciso saber
 
-Funções e gráficos (Aula 1), modelos de mercado (Aula 2) e fatorização de polinómios.
+
 
 ## Com software
 
@@ -37,4 +37,4 @@ Em Python (biblioteca *sympy*), `limit((x**2-1)/(x-1), x, 1)` dá 2 e `diff(2000
 
 ## Seguinte
 
-[Aula 5: Regras de derivação, diferencial, análise marginal e elasticidade](../aula-05/index.md)
+[Aula 2: Regras de derivação, diferencial, análise marginal e elasticidade](../aula-05/index.md)
