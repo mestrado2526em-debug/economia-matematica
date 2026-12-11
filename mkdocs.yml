@@ -6,6 +6,7 @@ nav:
   - Início: index.md
   - Aulas:
       - aulas/index.md
+      - Aula 1: aulas/aula-01/index.md
       - Aula 4: aulas/aula-04/index.md
       - Aula 5: aulas/aula-05/index.md
   - Avaliação: avaliacao.md
