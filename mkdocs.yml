@@ -1,0 +1,62 @@
+site_name: Economia Matemática
+site_description: Materiais da disciplina de Economia Matemática, Mestrado em Economia Aplicada, Universidade de Cabo Verde
+copyright: Universidade de Cabo Verde, Escola de Negócios e Governação · 2026/2027
+
+nav:
+  - Início: index.md
+  - Aulas:
+      - aulas/index.md
+      - Aula 4: aulas/aula-04/index.md
+      - Aula 5: aulas/aula-05/index.md
+  - Avaliação: avaliacao.md
+  - Referências: referencias.md
+
+theme:
+  name: material
+  language: pt
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
