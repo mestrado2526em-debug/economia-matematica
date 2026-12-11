@@ -1,10 +1,10 @@
 ---
-title: "Aula 4: Limites, continuidade e derivada"
+title: "Aula 1: Pre_Requisistos"
 ---
 
-# Aula 4: Limites, continuidade e o conceito de derivada
+# Aula 4: Pre_requisitos
 
-*30 de dezembro de 2026*
+*30 de novembro de 2026*
 
 Até aqui todas as relações eram retas. Nesta aula tratamos três situações em que isso deixa de chegar: o custo médio que se aproxima de um valor sem lá chegar (dessalinização), a fatura da água que dá um salto de escalão para escalão, e o custo de uma padaria que cresce cada vez mais depressa. Para isso precisamos de três ideias, por esta ordem: **limite**, **continuidade** e **derivada**.
 
