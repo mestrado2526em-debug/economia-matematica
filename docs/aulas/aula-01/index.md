@@ -8,7 +8,7 @@ title: "Aula 1: Título curto"
 
 Uma ou duas frases sobre o que a aula trata.
 
-[:material-download: Descarregar o apontamento (PDF)](Aula1.pdf){ .md-button .md-button--primary }
+[:material-download: Descarregar o apontamento (PDF)](Aula1_Pre_requisistos.pdf){ .md-button .md-button--primary }
 
 ## Objetivos
 
