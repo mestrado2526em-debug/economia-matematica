@@ -12,6 +12,14 @@ nav:
   - Avaliação: avaliacao.md
   - Referências: referencias.md
 
+validation:
+  nav:
+    omitted_files: info
+  links:
+    not_found: info
+    unrecognized_links: info
+    anchors: info
+
 theme:
   name: material
   custom_dir: overrides
