@@ -8,7 +8,38 @@ title: "Aula 4: Limites, continuidade e derivada"
 
 Até aqui todas as relações eram retas. Nesta aula tratamos três situações em que isso deixa de chegar: o custo médio que se aproxima de um valor sem lá chegar (dessalinização), a fatura da água que dá um salto de escalão para escalão, e o custo de uma padaria que cresce cada vez mais depressa. Para isso precisamos de três ideias, por esta ordem: **limite**, **continuidade** e **derivada**.
 
-[:material-download: Descarregar o apontamento (PDF)](Aula4_Limites_Continuidade_Derivada.pdf){ .md-button .md-button--primary }
+## Materiais da aula
+
+<div class="grid cards" markdown>
+
+-   :material-file-document-outline: **Apontamento da aula**
+
+    ---
+
+    Texto completo, com exemplos resolvidos passo a passo e exercícios.
+
+    [:material-eye: Abrir](Aula4_Limites_Continuidade_Derivada.pdf){ target="_blank" }
+    · [:material-download: Descarregar](Aula4_Limites_Continuidade_Derivada.pdf){ download }
+
+-   :material-pencil-box-outline: **Ficha de exercícios**
+
+    ---
+
+    14 questões em quatro partes: limites, limites no infinito, continuidade e derivada.
+
+    [:material-eye: Abrir](ficha.pdf){ target="_blank" }
+    · [:material-download: Descarregar](ficha.pdf){ download }
+
+-   :material-presentation: **Apresentação da aula**
+
+    ---
+
+    55 diapositivos, versão sem pausas, para rever e imprimir.
+
+    [:material-eye: Abrir](slides.pdf){ target="_blank" }
+    · [:material-download: Descarregar](slides.pdf){ download }
+
+</div>
 
 ## Objetivos
 
